@@ -1,5 +1,8 @@
-# Spring 2025
+# Schedule
 
+Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (D348) unless otherwise indicated. Everyone is welcome.
+
+## Spring 2025
 
 06/01/2025 | Claudia 
 
