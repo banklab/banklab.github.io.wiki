@@ -48,5 +48,27 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 * The minutes do *not* have to be written in perfect sentences or be understandable by someone who did not attend the lab meeting.
 * The minute writer is encouraged to check in with the presenter afterward to see whether anything is unclear or to complete parts during which the minute writer got lost.
 
+# Grading Criteria for the course "Theoretical Ecology and Evolution, seminar and journal club" (aka THEE Lab Meeting)
+
+## Requirements for passing the course
+
+* attended regularly (and gave notice in advance of missing a session)
+* chaired one session
+* took minutes in one session
+* (co-)presented a paper, mentored by a senior lab member, or presented thesis/project work
+
+## Grading criteria
+
+* fulfilled "passing" criteria above
+* active participation 
+> A perfect grade requires: asking questions throughout the semester 
+* "readable" minutes
+> A perfect grade requires: reasonable English writing; summarized the main questions and suggestions from the audience
+* quality of paper presentation 
+> A perfect grade requires: provided small summary; showed and explained key figure(s); raised interesting discussion points; presentation timed to allow for discussion
+* appropriate chairing
+> A perfect grade requires: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions
+
+
 
 
