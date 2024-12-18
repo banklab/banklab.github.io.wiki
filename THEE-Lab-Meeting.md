@@ -14,23 +14,24 @@ Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab
 
 03/02/2025 | Dhanya
 
-# Lab Meeting Guidelines
+# Lab meeting guidelines
+_Version from 18 December 2024_
 
-## Guidelines for inclusive meetings
+## Inclusive meetings
 
-All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [inclusive_meeting_guide.pdf](https://unibe365.sharepoint.com/:b:/r/teams/IEE-THEE-TheoreticalEcologyandEvolution-Labmeeting/Freigegebene%20Dokumente/inclusive_meeting_guide.pdf?csf=1&web=1&e=y4CQI1)
+All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [inclusive_meeting_guide.pdf](https://edib.harvard.edu/files/dib/files/inclusive_meeting_guide_final_1.pdf?m=1617641674)
  
-## Guidelines for lab meeting presentations
+## Guidelines for lab meeting presentations by regular participants
+_These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers._
 
-* The presentation material you can bring is limited to 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; the speaker is allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address
-* The above rule does not apply to BSc and MSc final presentations and invited speakers. Other exceptions may be granted upon request ;-) 
+* The presentation material you can bring is limited to 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; the speaker is allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address.
 * Phrase what you would like to hear feedback on early during your presentation (e.g., on the research question, presentation flow, ways to attack a specific problem, alternative methods, visualization options, interpretations of a result, conclusions,...).
 * Focus on one problem or question that is important for you at the moment (i.e., no full research talk unless you are practicing for a conference/seminar presentation). Plan to talk for no more than 20-25 minutes in total.
 * Also for preliminary figures, add the meaning and values of all parameters, etc. (no need for it to be pretty), and make sure that figures and text are of readable size on the screen and in the room.
 * Make sure to set up the computer/owl/Zoom/microphone/speakers early (with help from the chair) so that we can start on time, especially if you are not using the lab computer. Using the lab computer is recommended for simplicity.
-* Uni Bern gives you access to licensed images from Adobe Stock and to Biorender.
+* Remember that Uni Bern gives you access to licensed images from Adobe Stock and to Biorender.
 
-## Chair duties
+## Chairing 
 
 * The chair helps the presenter set up the computer, owl, and (if necessary) the Zoom meeting so that everything is running by the start time of the lab meeting. Please be around in person for this task and coordinate in advance with the presenter.
 * The chair makes the meeting accessible for Zoom participants (make sure the presenter is visible, especially when they are explaining something on the whiteboard; make sure the speaker stays connected; monitor the zoom chat)
@@ -39,7 +40,7 @@ All participants of the lab meeting are asked to be mindful of maintaining an in
 * The chair is encouraged to stop the discussion if it gets too technical, if people interrupt each other mid-sentence, or if only the presenter and one other person are speaking.
 * The chair is responsible for putting the owl and other equipment back on its shelf after the lab meeting.
 
-## Minute duties
+## Minutes
 
 * The main goal of the minutes is to roughly keep track of the discussion. 
 * There is no need to summarize the content of the presentation itself in detail because it should be contained in the presentation slides.
