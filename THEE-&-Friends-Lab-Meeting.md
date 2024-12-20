@@ -1,8 +1,8 @@
-# Schedule
-
-Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (D348) unless otherwise indicated. Everyone is welcome.
+Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348) unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites.
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
+
+# Schedule
 
 ## Spring 2025
 
