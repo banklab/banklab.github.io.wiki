@@ -1,4 +1,4 @@
-Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348) unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites.
+Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites.
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
@@ -24,7 +24,7 @@ _Version from 18 December 2024_
 All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [Inclusive Meeting Guide](https://edib.harvard.edu/files/dib/files/inclusive_meeting_guide_final_1.pdf?m=1617641674)
  
 ## Guidelines for lab meeting presentations by regular participants
-_These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers._
+> These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers.
 
 * The presentation material you can bring is limited to 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; the speaker is allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address.
 * Phrase what you would like to hear feedback on early during your presentation (e.g., on the research question, presentation flow, ways to attack a specific problem, alternative methods, visualization options, interpretations of a result, conclusions,...).
@@ -51,7 +51,7 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 * The minute writer is encouraged to check in with the presenter afterward to see whether anything is unclear or to complete parts during which the minute writer got lost.
 
 # Grading Criteria for the course "Theoretical Ecology and Evolution, seminar and journal club" (aka THEE Lab Meeting)
-> MSc students and advanced BSc students can receive 2 ECTS credits for this course, which runs under the name "466571-<semesterID>-0: Theoretical Ecology and Evolution, seminar and journal club" in Ilias and KSL.
+MSc students and advanced BSc students can receive 2 ECTS credits for this course, which runs under the name "466571-<semesterID>-0: Theoretical Ecology and Evolution, seminar and journal club" in Ilias and KSL.
 
 ## Requirements for passing the course
 > Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
