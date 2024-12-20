@@ -56,7 +56,7 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 ## Requirements for passing the course
 > Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
 
-* attended regularly (and gave notice in advance of missing a session)
+* attended regularly during the lecture period (and gave notice in advance of missing a session)
 * chaired one session
 * took minutes in one session
 * (co-)presented a paper, mentored by a senior lab member, or presented thesis/project work
