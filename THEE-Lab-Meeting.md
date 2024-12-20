@@ -8,7 +8,7 @@ Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab
 
 13/01/2025 | Karolina
 
-20/01/2025 | [Malvika Srivastava](https://scholar.google.ch/citations?user=g6eLK2IAAAAJ&hl=en&oi=ao)
+20/01/2025 | [Malvika Srivastava](https://scholar.google.ch/citations?user=g6eLK2IAAAAJ&hl=en&oi=ao) | Adaptive landscapes across multiple scales | Pre-reading: [PhD thesis intro](https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.research-collection.ethz.ch%2Fbitstream%2Fhandle%2F20.500.11850%2F698738%2F1%2FDoctoral_Thesis_Malvika_Srivastava.pdf&data=05%7C02%7Cclaudia.bank%40unibe.ch%7C4b5a43b66f9b487db11a08dd2025e056%7Cd400387a212f43eaac7f77aa12d7977e%7C1%7C0%7C638702069216152842%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=VHbB4juYZbagVNOZZwxXjIWDP%2BLYGPg%2B45RW%2Bfr%2F3Qs%3D&reserved=0)
 
 28/01/2025 (Tuesday 11:15!) | [Oscar Gagiotti](https://scholar.google.ch/citations?user=9ew0HZ8AAAAJ&hl=en&oi=ao)
 
