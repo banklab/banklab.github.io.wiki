@@ -51,7 +51,7 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 * The minute writer is encouraged to check in with the presenter afterward to see whether anything is unclear or to complete parts during which the minute writer got lost.
 
 # Grading Criteria for the course "Theoretical Ecology and Evolution, seminar and journal club" (aka THEE Lab Meeting)
-> MSc students and advanced BSc students can receive 2 ECTS credits for this course, which runs under the name "466571-FS2025-0: Theoretical Ecology and Evolution, seminar and journal club" in Ilias and KSL.
+> MSc students and advanced BSc students can receive 2 ECTS credits for this course, which runs under the name "466571-<semesterID>-0: Theoretical Ecology and Evolution, seminar and journal club" in Ilias and KSL.
 
 ## Requirements for passing the course
 > Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
