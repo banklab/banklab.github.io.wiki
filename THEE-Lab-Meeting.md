@@ -2,9 +2,11 @@
 
 Lab meetings take place on Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (D348) unless otherwise indicated. Everyone is welcome.
 
+Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
+
 ## Spring 2025
 
-06/01/2025 | Claudia 
+06/01/2025 | Claudia | Yearly Lab Review & Preview
 
 13/01/2025 | Karolina
 
@@ -19,7 +21,7 @@ _Version from 18 December 2024_
 
 ## Inclusive meetings
 
-All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [inclusive_meeting_guide.pdf](https://edib.harvard.edu/files/dib/files/inclusive_meeting_guide_final_1.pdf?m=1617641674)
+All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [Inclusive Meeting Guide](https://edib.harvard.edu/files/dib/files/inclusive_meeting_guide_final_1.pdf?m=1617641674)
  
 ## Guidelines for lab meeting presentations by regular participants
 _These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers._
@@ -33,12 +35,12 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 
 ## Chairing 
 
-* The chair helps the presenter set up the computer, owl, and (if necessary) the Zoom meeting so that everything is running by the start time of the lab meeting. Please be around in person for this task and coordinate in advance with the presenter.
+* The chair helps the presenter set up the computer, and (if necessary) the Zoom meeting and meeting owl so that everything is running by the start time of the lab meeting. Please be around in person for this task and coordinate in advance with the presenter.
 * The chair makes the meeting accessible for Zoom participants (make sure the presenter is visible, especially when they are explaining something on the whiteboard; make sure the speaker stays connected; monitor the zoom chat)
 * The chair keeps an eye on the time and enforces a 5-10 minute break after around 45 minutes.
 * The chair gives the word to people who want to speak or who may not have been seen by the presenter (e.g., raising a hand on Zoom or sitting behind the back of the presenter).
 * The chair is encouraged to stop the discussion if it gets too technical, if people interrupt each other mid-sentence, or if only the presenter and one other person are speaking.
-* The chair is responsible for putting the owl and other equipment back on its shelf after the lab meeting.
+* The chair is responsible for putting the owl and other equipment back in its shelf after the lab meeting.
 
 ## Minutes
 
@@ -49,8 +51,10 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 * The minute writer is encouraged to check in with the presenter afterward to see whether anything is unclear or to complete parts during which the minute writer got lost.
 
 # Grading Criteria for the course "Theoretical Ecology and Evolution, seminar and journal club" (aka THEE Lab Meeting)
+> MSc students and advanced BSc students can receive 2 ECTS credits for this course, which runs under the name "466571-FS2025-0: Theoretical Ecology and Evolution, seminar and journal club" in Ilias and KSL.
 
 ## Requirements for passing the course
+> Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
 
 * attended regularly (and gave notice in advance of missing a session)
 * chaired one session
@@ -60,14 +64,14 @@ _These rules do not apply to BSc/MSc thesis or final project presentations, and 
 ## Grading criteria
 
 * fulfilled "passing" criteria above
-* active participation 
-> A perfect grade requires: asking questions throughout the semester 
+* active participation
+> A perfect grade requires: asked questions regularly throughout the semester 
 * "readable" minutes
-> A perfect grade requires: reasonable English writing; summarized the main questions and suggestions from the audience
+> A perfect grade requires: reasonable English writing; coherently recorded the main questions and suggestions from the audience
 * quality of paper presentation 
 > A perfect grade requires: provided small summary; showed and explained key figure(s); raised interesting discussion points; presentation timed to allow for discussion
 * appropriate chairing
-> A perfect grade requires: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions
+> A perfect grade requires: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions (if applicable)
 
 
 
