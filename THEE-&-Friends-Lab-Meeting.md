@@ -23,10 +23,10 @@ _Version from 18 December 2024_
 
 All participants of the lab meeting are asked to be mindful of maintaining an inclusive meeting atmosphere. Here is a guide to inclusive meetings that can serve as inspiration: [Inclusive Meeting Guide](https://edib.harvard.edu/files/dib/files/inclusive_meeting_guide_final_1.pdf?m=1617641674)
  
-## Guidelines for lab meeting presentations
+## Presenting
 > These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers.
 
-* The presentation material you can bring is limited to 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; the speaker is allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address.
+* Your presentation material should not exceed 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; you are allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address.
 * Phrase what you would like to hear feedback on early during your presentation (e.g., on the research question, presentation flow, ways to attack a specific problem, alternative methods, visualization options, interpretations of a result, conclusions,...).
 * Focus on one problem or question that is important for you at the moment (i.e., no full research talk unless you are practicing for a conference/seminar presentation). Plan to talk for no more than 20-25 minutes in total.
 * Also for preliminary figures, add the meaning and values of all parameters, etc. (no need for it to be pretty), and make sure that figures and text are of readable size on the screen and in the room.
