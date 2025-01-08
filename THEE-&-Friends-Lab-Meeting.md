@@ -22,7 +22,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 17/02/2025 | Zach
 
-24/02/2025 | Mado
+24/02/2025 | Stephan
 
 03/03/2025 | Russ
 
@@ -35,6 +35,8 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 31/03/2025 | Spring Break
 
 07/04/2025 | Ianis
+
+14/04/2025 | Mado
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
