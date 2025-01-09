@@ -18,7 +18,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 03/02/2025 | Dhanya
 
-10/02/2025 | Suman
+10/02/2025 | Julio
 
 17/02/2025 | Zach
 
@@ -26,7 +26,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 03/03/2025 | Russ
 
-10/03/2025 | Julio
+10/03/2025 | Suman
 
 17/03/2025 | Loraine
 
