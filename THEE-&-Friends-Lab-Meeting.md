@@ -16,17 +16,17 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 28/01/2025 (Tuesday 11:15!) | [Oscar Gagiotti](https://scholar.google.ch/citations?user=9ew0HZ8AAAAJ&hl=en&oi=ao) | Deep Learning in Population Genetics
 
-03/02/2025 | Dhanya
+03/02/2025 | Julio
 
-10/02/2025 | Julio
+10/02/2025 | Zach
 
-17/02/2025 | Zach
+17/02/2025 | Russ
 
 24/02/2025 | Stephan
 
-03/03/2025 | Russ
+03/03/2025 | Suman
 
-10/03/2025 | Suman
+10/03/2025 | Lucy Lansch-Justen
 
 17/03/2025 | Loraine
 
