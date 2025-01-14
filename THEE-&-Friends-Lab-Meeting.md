@@ -26,7 +26,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 03/03/2025 | Suman
 
-10/03/2025 | Lucy Lansch-Justen
+10/03/2025 | [Lucy Lansch-Justen] (https://orcid.org/0000-0001-7470-2038)
 
 17/03/2025 | Loraine
 
