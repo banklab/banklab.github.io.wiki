@@ -27,7 +27,7 @@ learning](https://unibe365-my.sharepoint.com/:b:/r/personal/claudia_bank_unibe_c
 
 03/03/2025 | Suman
 
-10/03/2025 | [Lucy Lansch-Justen](https://orcid.org/0000-0001-7470-2038)
+10/03/2025 | [Lucy Lansch-Justen](https://orcid.org/0000-0001-7470-2038) | Estimating mutation rates under heterogeneous stress responses | Pre-reading: [Estimating mutation rates under heterogeneous stress responses](https://doi.org/10.1371/journal.pcbi.1012146)
 
 17/03/2025 | Loraine
 
