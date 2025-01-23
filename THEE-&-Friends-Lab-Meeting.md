@@ -38,6 +38,8 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 14/04/2025 | Mado
 
+21/04/2025 | Dhanya
+
 # Lab meeting guidelines
 _Version from 18 December 2024_
 
