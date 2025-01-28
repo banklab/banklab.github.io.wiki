@@ -16,9 +16,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 28/01/2025 (Tuesday 11:15!) | Cancelled!!!
 
-03/02/2025 | Julio
+03/02/2025 | Julio | DMIs and heterosis effects on neutral sites | Pre-reading: [CutterPayseur2013 -  Genomic signatures of selection at linked sites]()
 
-10/02/2025 | Zach
+10/02/2025 | Zach | The influence of heat extremes on the soil microbiome: a metagenomic approach | Pre-reading: [Knight 2024 - Soil microbiomes show consistent and predictable responses to extreme events]()
 
 17/02/2025 | Russ
 
