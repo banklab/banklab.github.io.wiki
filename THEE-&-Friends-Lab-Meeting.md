@@ -32,13 +32,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 24/03/2025 | Jacob
 
-31/03/2025 | Spring Break
+31/03/2025 | Ianis
 
-07/04/2025 | Ianis
+07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
 
 14/04/2025 | Mado
 
-21/04/2025 | Dhanya
+21/04/2025 | Spring Break
+
+28/04/2025 | Dhanya
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
