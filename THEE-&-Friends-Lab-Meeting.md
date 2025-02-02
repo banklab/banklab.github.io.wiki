@@ -20,7 +20,8 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/02/2025 | Zach | The influence of heat extremes on the soil microbiome: a metagenomic approach | Pre-reading: [Knight 2024 - Soil microbiomes show consistent and predictable responses to extreme events](https://github.com/user-attachments/files/18573875/s41586-024-08185-3.pdf)
 
-17/02/2025 | Russ
+17/02/2025 | Russ | What are the potential selection pressures that drive genotypic local adaptation in gut microbial species? | Pre-reading:
+[Garud 2019 - Evolutionary dynamics of bacteria in the gut microbiome](https://github.com/user-attachments/files/18631952/Evolutionary.dynamics.of.bacteria.in.the.gut.microbiome.within.and.across.hosts.pdf)
 
 24/02/2025 | Stephan
 
