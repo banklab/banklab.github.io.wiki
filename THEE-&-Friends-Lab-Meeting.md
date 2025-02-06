@@ -37,7 +37,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
 
-14/04/2025 | Himani Sachdeva
+14/04/2025 | [Himani Sachdeva](https://scholar.google.com/citations?user=9RoZQsIAAAAJ&hl=en)
 
 21/04/2025 | Spring Break
 
