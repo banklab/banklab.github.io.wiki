@@ -29,19 +29,23 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/03/2025 | [Lucy Lansch-Justen](https://orcid.org/0000-0001-7470-2038) | Estimating mutation rates under heterogeneous stress responses | Pre-reading: [Estimating mutation rates under heterogeneous stress responses](https://doi.org/10.1371/journal.pcbi.1012146)
 
-17/03/2025 | Loraine
+17/03/2025 | Hermina
 
-24/03/2025 | Jacob
+24/03/2025 | Loraine
 
-31/03/2025 | Ianis
+31/03/2025 | Jacob
 
 07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
 
-14/04/2025 | Mado
+14/04/2025 | Himani Sachdeva
 
 21/04/2025 | Spring Break
 
-28/04/2025 | Dhanya
+28/04/2025 | Ianis
+
+05/05/2025 | Mado
+
+12/05/2025 | Dhanya
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
