@@ -23,7 +23,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 17/02/2025 | Russ | What are the potential selection pressures that drive genotypic local adaptation in gut microbial species? | Pre-reading:
 [Garud 2019 - Evolutionary dynamics of bacteria in the gut microbiome](https://github.com/user-attachments/files/18631952/Evolutionary.dynamics.of.bacteria.in.the.gut.microbiome.within.and.across.hosts.pdf)
 
-24/02/2025 | Stephan
+24/02/2025 | Stephan | A (toy) model for the evolution of microbial genome size | Pre-reading: [Martinez-Gutierrez 2022 - Genome size distributions in bacteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC9166353/pdf/pgen.1010220.pdf)
 
 03/03/2025 | Suman
 
