@@ -6,7 +6,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 ## Spring 2025
 
-> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this spring: 25/02/2025 [Rike Stelkens](https://scholar.google.ch/citations?user=Sus9od4AAAAJ&hl=en&oi=ao); 26/02/2025 [Jasmine Ono](https://scholar.google.ch/citations?user=7c4yU20AAAAJ&hl=en&oi=ao); 25/03/2025 [Pleuni Pennings];(https://scholar.google.ch/citations?user=cbSx5n0AAAAJ&hl=en&oi=ao); 26/03/2025 [Piyanun Harnpicharnchai](https://orcid.org/0000-0003-4920-6467).
+> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this spring: 25/02/2025 [Rike Stelkens](https://scholar.google.ch/citations?user=Sus9od4AAAAJ&hl=en&oi=ao); 26/02/2025 [Jasmine Ono](https://scholar.google.ch/citations?user=7c4yU20AAAAJ&hl=en&oi=ao); 25/03/2025 [Pleuni Pennings](https://scholar.google.ch/citations?user=cbSx5n0AAAAJ&hl=en&oi=ao); 26/03/2025 [Piyanun Harnpicharnchai](https://orcid.org/0000-0003-4920-6467).
 
 06/01/2025 | Claudia | Yearly Lab Review & Preview
 
