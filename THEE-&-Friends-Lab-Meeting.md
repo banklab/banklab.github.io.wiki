@@ -1,10 +1,12 @@
-Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites.
+Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit.
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (stephan.peischl@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
 # Schedule
 
 ## Spring 2025
+
+> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this spring: 25/02/2025 [Rike Stelkens](https://scholar.google.ch/citations?user=Sus9od4AAAAJ&hl=en&oi=ao); 26/02/2025 [Jasmine Ono](https://scholar.google.ch/citations?user=7c4yU20AAAAJ&hl=en&oi=ao); 25/03/2025 [Pleuni Pennings];(https://scholar.google.ch/citations?user=cbSx5n0AAAAJ&hl=en&oi=ao); 26/03/2025 [Piyanun Harnpicharnchai](https://orcid.org/0000-0003-4920-6467).
 
 06/01/2025 | Claudia | Yearly Lab Review & Preview
 
