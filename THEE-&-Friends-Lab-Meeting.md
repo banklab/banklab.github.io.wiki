@@ -35,7 +35,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 24/03/2025 | Loraine
 
-31/03/2025 | Jacob
+31/03/2025 | [Alex Zarebski](https://aezarebski.github.io/)
 
 07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
 
@@ -43,13 +43,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 21/04/2025 | Spring Break
 
-28/04/2025 | Ianis
+28/04/2025 | Jacob
 
-05/05/2025 | Mado
+05/05/2025 | Ianis
 
-12/05/2025 | Dhanya
+12/05/2025 | Mado
 
-19/05/2025 | Stefan
+19/05/2025 | Dhanya
+
+26/05/2025 | Stefan
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
