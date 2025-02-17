@@ -53,6 +53,10 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 26/05/2025 | BSc thesis presentations
 
+02/06/2025 | Dhanya
+
+09/06/2025 | Stefan
+
 # Lab meeting guidelines
 _Version from 18 December 2024_
 
