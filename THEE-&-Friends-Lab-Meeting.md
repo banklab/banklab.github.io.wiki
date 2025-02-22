@@ -27,7 +27,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 24/02/2025 | Stephan | A (toy) model for the evolution of microbial genome size | Pre-reading: [Martinez-Gutierrez 2022 - Genome size distributions in bacteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC9166353/pdf/pgen.1010220.pdf)
 
-03/03/2025 | Suman | Structure of uncorrelated multi-phenotype fitness landscapes | Pre-reading: [Kauffman 1987](https://github.com/user-attachments/files/18921124/kauffman87towards.pdf) Most relevant part pages 8-14
+03/03/2025 | Suman | Structure of uncorrelated multi-phenotype fitness landscapes | Pre-reading: [Kauffman 1987](https://github.com/user-attachments/files/18921124/kauffman87towards.pdf) (Most relevant part pages 8-14)
 
 10/03/2025 | [Lucy Lansch-Justen](https://orcid.org/0000-0001-7470-2038) | Estimating mutation rates under heterogeneous stress responses | Pre-reading: [Estimating mutation rates under heterogeneous stress responses](https://doi.org/10.1371/journal.pcbi.1012146)
 
