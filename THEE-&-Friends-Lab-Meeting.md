@@ -43,19 +43,21 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 21/04/2025 | Spring Break
 
-28/04/2025 | Jacob
+28/04/2025 | Ianis
 
-05/05/2025 | Ianis
+05/05/2025 | Jacob
 
-12/05/2025 | Mado
+12/05/2025 | Rüya
 
 19/05/2025 | [Marco Davoli](https://scholar.google.ch/citations?user=3MHcv-QAAAAJ&hl=en&oi=ao)
 
 26/05/2025 | BSc thesis presentations
 
-02/06/2025 | Dhanya
+02/06/2025 | Mado
 
-09/06/2025 | Stefan
+09/06/2025 | Dhanya
+
+16/06/2025 | Stefan
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
