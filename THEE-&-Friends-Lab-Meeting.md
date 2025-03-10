@@ -31,7 +31,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/03/2025 | [Lucy Lansch-Justen](https://orcid.org/0000-0001-7470-2038) | Estimating mutation rates under heterogeneous stress responses | Pre-reading: [Estimating mutation rates under heterogeneous stress responses](https://doi.org/10.1371/journal.pcbi.1012146)
 
-17/03/2025 | Hermina
+17/03/2025 | Hermina | Why make a database of mathematical models in ecology & evolution? Teaching and/or Research | Pre-reading: [EcoEvoApps: Interactive apps for theoretical models](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.9556)
 
 24/03/2025 | Loraine
 
