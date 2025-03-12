@@ -39,7 +39,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
 
-14/04/2025 | [Himani Sachdeva](https://scholar.google.com/citations?user=9RoZQsIAAAAJ&hl=en) | Polygenic barriers to gene flow between species
+14/04/2025 | [Himani Sachdeva](https://scholar.google.com/citations?user=9RoZQsIAAAAJ&hl=en) | Polygenic barriers to gene flow between species | Pre-reading: [Reproductive isolation via polygenic local adaptation in sub-divided populations](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010297)
 
 21/04/2025 | Spring Break
 
