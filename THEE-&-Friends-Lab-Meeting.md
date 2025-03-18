@@ -33,7 +33,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 17/03/2025 | Hermina | Why make a database of mathematical models in ecology & evolution? Teaching and/or Research | Pre-reading: [EcoEvoApps: Interactive apps for theoretical models](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.9556)
 
-24/03/2025 | Loraine
+24/03/2025 | Loraine | Modelling intergenomic epistasis? | Pre-reading: [How Do Species Interactions Affect Evolutionary Dynamics Across Whole Communities?](https://doi.org/10.1146/annurev-ecolsys-112414-054030)
 
 31/03/2025 | [Alex Zarebski](https://aezarebski.github.io/)
 
