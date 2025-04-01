@@ -37,7 +37,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 31/03/2025 | [Alex Zarebski](https://aezarebski.github.io/) | Neural estimators for phylodynamics | Pre-reading: [Deep learning from phylogenies to uncover the epidemiological dynamics of outbreaks](https://www.nature.com/articles/s41467-022-31511-0)
 
-07/04/2025 | [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html)
+07/04/2025 | Jacob | Modeling genome evolution with expanding fitness landscapes | Pre-reading: [The dimensionality of niche space allows bounded and unbounded processes to jointly influence diversification](https://www.nature.com/articles/s41467-018-06732-x)
 
 14/04/2025 | [Himani Sachdeva](https://scholar.google.com/citations?user=9RoZQsIAAAAJ&hl=en) | Polygenic barriers to gene flow between species | Pre-reading: [Reproductive isolation via polygenic local adaptation in sub-divided populations](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010297)
 
@@ -45,7 +45,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 28/04/2025 | Ianis
 
-05/05/2025 | Jacob
+05/05/2025 | Dhanya
 
 12/05/2025 | Rüya
 
@@ -55,7 +55,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/06/2025 | Mado
 
-09/06/2025 | Dhanya
+09/06/2025 | Discussion + End of Semester Celebration
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
