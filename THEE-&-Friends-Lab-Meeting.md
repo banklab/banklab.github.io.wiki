@@ -47,7 +47,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 21/04/2025 | Spring Break
 
-28/04/2025 | Ianis
+28/04/2025 | Ianis | Automated Machine Learning for Identifying Environmental Factors Driving Microbial Community Composition | Pre-reading: [Ranking environmental and edaphic attributes driving soil microbial community structure](https://pubmed.ncbi.nlm.nih.gov/38827504)
 
 05/05/2025 | Dhanya
 
