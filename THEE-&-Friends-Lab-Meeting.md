@@ -53,7 +53,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 12/05/2025 | Rüya
 
-19/05/2025 | [Marco Davoli](https://scholar.google.ch/citations?user=3MHcv-QAAAAJ&hl=en&oi=ao)
+19/05/2025 | [Marco Davoli](https://scholar.google.ch/citations?user=3MHcv-QAAAAJ&hl=en&oi=ao) | Building a Holocene megafauna–plant interactions atlas to guide rewilding in the Anthropocene for key-habitat conservation and carbon sequestration | Pre-reading: [Integrating functional traits into trophic rewilding science](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.14307)
 
 26/05/2025 | BSc thesis presentations
 
