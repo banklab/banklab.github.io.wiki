@@ -49,9 +49,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 28/04/2025 | Ianis | Automated Machine Learning for Identifying Environmental Factors Driving Microbial Community Composition | Pre-reading: [Ranking environmental and edaphic attributes driving soil microbial community structure](https://pubmed.ncbi.nlm.nih.gov/38827504)
 
-05/05/2025 | Dhanya
+05/05/2025 | Dhanya | Eco-evolutionary dynamics of regime shifts and tipping points in ecosystems | Pre-reading: [Ecosystem tipping points in an evolving world](https://www.nature.com/articles/s41559-019-0797-2)
 
-12/05/2025 | Rüya
+12/05/2025 | Rüya | Determinants of the reachability of high fitness peaks in rugged fitness landscapes | Pre-reading: [On the Probability of Reaching High Peaks in Fitness Landscapes by Adaptive Walks](https://academic.oup.com/mbe/article/42/4/msaf066/8090479?login=true)
 
 19/05/2025 | [Marco Davoli](https://scholar.google.ch/citations?user=3MHcv-QAAAAJ&hl=en&oi=ao) | Building a Holocene megafauna–plant interactions atlas to guide rewilding in the Anthropocene for key-habitat conservation and carbon sequestration | Pre-reading: [Integrating functional traits into trophic rewilding science](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.14307)
 
