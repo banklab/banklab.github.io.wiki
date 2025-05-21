@@ -1,5 +1,5 @@
 
-![Image_THEE_LabMeeting_2025](https://github.com/user-attachments/assets/412c31cd-187c-468f-a638-f8976adcadbf)
+![Image_THEE_LabMeeting_2025](https://github.com/user-attachments/assets/6b22c93e-33d7-485f-85b1-f25aa2cc30ad)
 
 
 Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in the Theory Lab (3rd floor, D348)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit.
