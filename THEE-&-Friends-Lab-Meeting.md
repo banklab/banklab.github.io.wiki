@@ -57,7 +57,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 26/05/2025 | BSc thesis presentations  + End of Semester Celebration
 
-02/06/2025 | Mado + Discussion
+02/06/2025 | Mado | Long Read sequence analysis on multidrug resistant E. coli in weaned dairy heifer rearing systems in Switzerland | Pre-reading: [Extended-spectrum beta-lactamase (ESBL)-producing E. coli in livestock and free-roaming wildlife](https://www.biorxiv.org/content/10.1101/2025.04.08.647752v1)
 
 16/06/2025 | Sabrina BSc thesis presentation
 
