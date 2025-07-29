@@ -10,7 +10,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 ## Fall 2025
 
-Will be posted soon!
+> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this fall: 07/10/2025 [Joachim Krug](https://scholar.google.ch/citations?user=5gJcwHkAAAAJ&hl=en&oi=ao); 18/11/2025 [Charles Mullon](https://scholar.google.ch/citations?hl=en&user=3m8FuuMAAAAJ); 09/12/2025 [Nancy Chen](https://scholar.google.ch/citations?hl=en&user=VOpNPTgAAAAJ).
+
+The lab meeting schedule will be posted soon!
 
 ## Spring 2025
 
