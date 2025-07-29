@@ -8,6 +8,10 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 # Schedule
 
+## Fall 2025
+
+Will be posted soon!
+
 ## Spring 2025
 
 > We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this spring: 25/02/2025 [Rike Stelkens](https://scholar.google.ch/citations?user=Sus9od4AAAAJ&hl=en&oi=ao); 26/02/2025 [Jasmine Ono](https://scholar.google.ch/citations?user=7c4yU20AAAAJ&hl=en&oi=ao); 25/03/2025 [Pleuni Pennings](https://scholar.google.ch/citations?user=cbSx5n0AAAAJ&hl=en&oi=ao); 26/03/2025 [Piyanun Harnpicharnchai](https://orcid.org/0000-0003-4920-6467).
@@ -55,11 +59,11 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 19/05/2025 | [Marco Davoli](https://scholar.google.ch/citations?user=3MHcv-QAAAAJ&hl=en&oi=ao) | Building a Holocene megafauna–plant interactions atlas to guide rewilding in the Anthropocene for key-habitat conservation and carbon sequestration | Pre-reading: [Integrating functional traits into trophic rewilding science](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.14307)
 
-26/05/2025 | BSc thesis presentations  + End of Semester Celebration
+26/05/2025 | Emma & Florin | BSc thesis presentations  + End of Semester Celebration
 
 02/06/2025 | Mado | Long Read sequence analysis on multidrug resistant E. coli in weaned dairy heifer rearing systems in Switzerland | Pre-reading: [Extended-spectrum beta-lactamase (ESBL)-producing E. coli in livestock and free-roaming wildlife](https://www.biorxiv.org/content/10.1101/2025.04.08.647752v1)
 
-16/06/2025 | Sabrina BSc thesis presentation
+16/06/2025 | Sabrina | MSc thesis presentation
 
 # Lab meeting guidelines
 _Version from 18 December 2024_
