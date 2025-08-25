@@ -20,31 +20,31 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 22/09/2025 | Jacob | MSc thesis presentation
 
-29/09/2025 | Andrea Agazzi
+29/09/2025 | Karolina
 
-06/10/2025 | Karolina
+06/10/2025 | Julio
 
 13/10/2025 | Kerstin | BSc thesis presentation
 
-20/10/2025 | Julio
+20/10/2025 | Zach
 
-27/10/2025 | Zach
+27/10/2025 | Russ
 
 03/11/2025 | Andrea Betancourt
 
 10/11/2025 | Kimba Duncan
 
-17/11/2025 | Russ
+17/11/2025 | Suman
 
 24/11/2025 | Sophie Rivara
 
-01/12/2025 | Suman
+01/12/2025 | Loraine
 
 08/12/2025 | Isabel Alves
 
-15/12/2025 | Loraine
+15/12/2025 | Ianis
 
-22/12/2025 | Ianis
+22/12/2025 |
 
 
 ## Spring 2025
