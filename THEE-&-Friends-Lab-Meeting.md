@@ -10,7 +10,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 ## Fall 2025
 
-> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this fall: 30/09/2025[Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html); 07/10/2025 [Joachim Krug](https://scholar.google.ch/citations?user=5gJcwHkAAAAJ&hl=en&oi=ao); 18/11/2025 [Charles Mullon](https://scholar.google.ch/citations?hl=en&user=3m8FuuMAAAAJ); 09/12/2025 [Nancy Chen](https://scholar.google.ch/citations?hl=en&user=VOpNPTgAAAAJ).
+> We are also hosting the following invited speakers in the [IEE's seminar series](https://www.iee.unibe.ch/studies/index_eng.html) this fall: 30/09/2025 [Andrea Agazzi](https://www.imsv.unibe.ch/about_us/staff/prof_dr_agazzi_andrea/index_eng.html); 07/10/2025 [Joachim Krug](https://scholar.google.ch/citations?user=5gJcwHkAAAAJ&hl=en&oi=ao); 18/11/2025 [Charles Mullon](https://scholar.google.ch/citations?hl=en&user=3m8FuuMAAAAJ); 09/12/2025 [Nancy Chen](https://scholar.google.ch/citations?hl=en&user=VOpNPTgAAAAJ).
 
 01/09/2025 | Stefan | How to define an objective function for the Baum-Welch optimization in PSMC inference with inversions? | Pre-reading:
 [Peischl 2013 - A sequential coalescent algorithm for chromosomal inversions](https://www.nature.com/articles/hdy201338)
