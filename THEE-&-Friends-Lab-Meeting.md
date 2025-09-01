@@ -15,7 +15,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 01/09/2025 | Stefan | How to define an objective function for the Baum-Welch optimization in PSMC inference with inversions? | Pre-reading:
 [Peischl 2013 - A sequential coalescent algorithm for chromosomal inversions](https://www.nature.com/articles/hdy201338)
 
-08/09/2025 | Timothy Fuqua
+08/09/2025 | [Timothy Fuqua](https://www.timothyfuqua.com/) | Pre-reading: [Yona 2018 - Random sequences rapidly evolve into de novo promoters](https://www.nature.com/articles/s41467-018-04026-w)
 
 15/09/2025 | Martin Kapun
 
