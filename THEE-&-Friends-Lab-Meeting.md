@@ -15,15 +15,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 01/09/2025 | Stefan | How to define an objective function for the Baum-Welch optimization in PSMC inference with inversions? | Pre-reading:
 [Peischl 2013 - A sequential coalescent algorithm for chromosomal inversions](https://www.nature.com/articles/hdy201338)
 
-08/09/2025 | [Timothy Fuqua](https://www.timothyfuqua.com/) | Pre-reading: [Yona 2018 - Random sequences rapidly evolve into de novo promoters](https://www.nature.com/articles/s41467-018-04026-w)
+08/09/2025 | [Timothy Fuqua](https://www.timothyfuqua.com/) | Where do new promoters come from? | Pre-reading: [Yona 2018 - Random sequences rapidly evolve into de novo promoters](https://www.nature.com/articles/s41467-018-04026-w)
 
-15/09/2025 | Martin Kapun
+15/09/2025 | [Martin Kapun](https://www.nhm.at/martin_kapun) | The evolution of Drosophila in changing environments: From population genetics to community ecology | Pre-reading: [Nunez 2025](https://academic.oup.com/mbe/article/42/8/msaf132/8237493)
 
 22/09/2025 | Julio
 
-29/09/2025 | Karolina
+29/09/2025 | Jacob | MSc thesis presentation
 
-06/10/2025 | Jacob | MSc thesis presentation
+06/10/2025 | Karolina
 
 13/10/2025 | Kerstin | BSc thesis presentation
 
@@ -31,9 +31,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 27/10/2025 | Russ
 
-03/11/2025 | Andrea Betancourt
+03/11/2025 | [Andrea Betancourt](https://scholar.google.com/citations?hl=en&user=fUOeAXUAAAAJ&view_op=list_works&sortby=pubdate)
 
-10/11/2025 | Kimba Duncan
+10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933)
 
 17/11/2025 | Suman
 
