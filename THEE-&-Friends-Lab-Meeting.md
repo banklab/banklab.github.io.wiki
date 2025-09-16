@@ -19,11 +19,11 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 15/09/2025 | Martin Kapun
 
-22/09/2025 | Jacob | MSc thesis presentation
+22/09/2025 | Julio
 
 29/09/2025 | Karolina
 
-06/10/2025 | Julio
+06/10/2025 | Jacob | MSc thesis presentation
 
 13/10/2025 | Kerstin | BSc thesis presentation
 
