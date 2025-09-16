@@ -17,7 +17,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 08/09/2025 | [Timothy Fuqua](https://www.timothyfuqua.com/) | Where do new promoters come from? | Pre-reading: [Yona 2018 - Random sequences rapidly evolve into de novo promoters](https://www.nature.com/articles/s41467-018-04026-w)
 
-15/09/2025 | [Martin Kapun](https://www.nhm.at/martin_kapun) | The evolution of Drosophila in changing environments: From population genetics to community ecology | Pre-reading: [Nunez 2025](https://academic.oup.com/mbe/article/42/8/msaf132/8237493)
+15/09/2025 | [Martin Kapun](https://www.nhm.at/martin_kapun) | The evolution of Drosophila in changing environments: From population genetics to community ecology | Pre-reading: [Nunez 2025 - The Expanded DEST 2.0 Genomic Resource](https://academic.oup.com/mbe/article/42/8/msaf132/8237493)
 
 22/09/2025 | Julio
 
