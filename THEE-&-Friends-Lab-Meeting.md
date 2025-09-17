@@ -19,7 +19,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 15/09/2025 | [Martin Kapun](https://www.nhm.at/martin_kapun) | The evolution of Drosophila in changing environments: From population genetics to community ecology | Pre-reading: [Nunez 2025 - The Expanded DEST 2.0 Genomic Resource](https://academic.oup.com/mbe/article/42/8/msaf132/8237493)
 
-22/09/2025 | Julio
+22/09/2025 | Julio | Allele-specific expression in freshwater fish of hybrid origin | Pre-reading: [Cooper 2020 - Allele-specific expression and gene regulation help explain transgressive thermal tolerance in non-native hybrids](https://pubmed.ncbi.nlm.nih.gov/33338297/)
 
 29/09/2025 | Jacob | MSc thesis presentation
 
