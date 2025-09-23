@@ -35,15 +35,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933)
 
-17/11/2025 | Suman
+17/11/2025 | Suman & Rüya
 
-24/11/2025 | Sophie Rivara
+24/11/2025 | [Sophie Rivara](https://orcid.org/0000-0001-8341-5348)
 
-01/12/2025 | Loraine
+01/12/2025 | Loraine & Joelle
 
-08/12/2025 | Isabel Alves
+08/12/2025 | [Isabel Alves](https://scholar.google.com/citations?hl=fr&user=In3JrxoAAAAJ&view_op=list_works&sortby=pubdate)
 
-15/12/2025 | Ianis
+15/12/2025 | Ianis & Luis
 
 22/12/2025 |
 
