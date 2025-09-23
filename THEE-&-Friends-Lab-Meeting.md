@@ -21,7 +21,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 22/09/2025 | Julio | Allele-specific expression in freshwater fish of hybrid origin | Pre-reading: [Cooper 2020 - Allele-specific expression and gene regulation help explain transgressive thermal tolerance in non-native hybrids](https://pubmed.ncbi.nlm.nih.gov/33338297/)
 
-29/09/2025 | Jacob | MSc thesis presentation
+29/09/2025 | Jacob | MSc thesis presentation | A Computationally Tractable Model for the Evolution of a Genome's Size and its Growing Fitness Landscape
 
 06/10/2025 | Karolina
 
