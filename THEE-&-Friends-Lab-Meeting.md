@@ -29,7 +29,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 20/10/2025 | Zach
 
-27/10/2025 | Russ & Amelia
+27/10/2025 | Russ & Florian
 
 03/11/2025 | [Andrea Betancourt](https://scholar.google.com/citations?hl=en&user=fUOeAXUAAAAJ&view_op=list_works&sortby=pubdate)
 
@@ -43,7 +43,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 08/12/2025 | [Isabel Alves](https://scholar.google.com/citations?hl=fr&user=In3JrxoAAAAJ&view_op=list_works&sortby=pubdate)
 
-15/12/2025 | Ianis & Luis & Florian
+15/12/2025 | Ianis & Luis
 
 22/12/2025 |
 
