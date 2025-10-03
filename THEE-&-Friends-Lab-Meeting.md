@@ -35,7 +35,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933)
 
-17/11/2025 | Suman & Sofia
+17/11/2025 | Suman
 
 24/11/2025 | Rüya & Emma | MSc project presentation
 
