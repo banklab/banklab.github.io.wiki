@@ -25,7 +25,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 06/10/2025 | Loraine | Addressing the repeatability of adaptation in the presence of intergenomic epistasis | Pre-reading: [Hablützel 2025 - Genetic basis of ecological interactions](https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/oik.10835)
 
-13/10/2025 | Kerstin | BSc thesis presentation
+13/10/2025 | Kerstin | BSc thesis presentation | Organization of Antimicrobial Resistance Genes in Cattle-Derived E.coli
 
 20/10/2025 | Zach
 
