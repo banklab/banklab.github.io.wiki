@@ -27,7 +27,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 13/10/2025 | Kerstin | BSc thesis presentation | Organization of Antimicrobial Resistance Genes in Cattle-Derived E.coli
 
-20/10/2025 | Zach
+20/10/2025 | Zach | Bacterial coexistence in the face of heat extremes and phage predation | Pre-reading: [Greenrod 2024 - Warming alters life-history traits and competition in a phage community]
 
 27/10/2025 | Russ & Florian
 
