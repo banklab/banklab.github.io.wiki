@@ -31,7 +31,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 27/10/2025 | Russ & Florian | Aquaculture Metagenomics | Pre-reading: [Yeaman 2022 - Evolution of polygenic traits](https://academic.oup.com/genetics/article/220/1/iyab134/6497714)
 
-03/11/2025 | [Andrea Betancourt](https://scholar.google.com/citations?hl=en&user=fUOeAXUAAAAJ&view_op=list_works&sortby=pubdate)
+03/11/2025 | [Andrea Betancourt](https://scholar.google.com/citations?hl=en&user=fUOeAXUAAAAJ&view_op=list_works&sortby=pubdate) | Fly genomes and transposable element invasions | Pre-reading: [Bourque 2018 - Ten things you should know about transposable elements](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1577-z)
 
 10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933)
 
