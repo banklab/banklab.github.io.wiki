@@ -35,7 +35,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933) | The changing face of water: An engine in the dissemination of antibiotic resistance within an ecosystem
 
-17/11/2025 | Suman
+17/11/2025 | Suman | From Evolutionary to Eco-Evolutionary Fitness Landscape Topography of Resource Competition | Pre-reading: [Lee 2023 - Resource competition can explain simplicity in microbial community assembly](https://www.pnas.org/doi/abs/10.1073/pnas.2212113120)
 
 24/11/2025 | Rüya & Emma | MSc project presentation
 
