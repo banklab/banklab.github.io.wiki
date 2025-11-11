@@ -33,7 +33,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 03/11/2025 | [Andrea Betancourt](https://scholar.google.com/citations?hl=en&user=fUOeAXUAAAAJ&view_op=list_works&sortby=pubdate) | Fly genomes and transposable element invasions | Pre-reading: [Bourque 2018 - Ten things you should know about transposable elements](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1577-z)
 
-10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933) | The changing face of water: An engine in the dissemination of antibiotic resistance within an ecosystem
+10/11/2025 | [Kimba Duncan](https://sciprofiles.com/profile/4050933) | The changing face of water: An engine in the dissemination of antibiotic resistance within an ecosystem | Pre-reading: [Kovacs 2024 - Phenotypic Antimicrobial Resistance in Staphylococcus sp. and Enterococcus sp. Isolated from Surface Water—A Preliminary Report](https://www.scilit.com/publications/c337a70ba43cf03f07dfa9d6fa472401)
 
 17/11/2025 | Suman | From Evolutionary to Eco-Evolutionary Fitness Landscape Topography of Resource Competition | Pre-reading: [Lee 2023 - Resource competition can explain simplicity in microbial community assembly](https://www.pnas.org/doi/abs/10.1073/pnas.2212113120)
 
