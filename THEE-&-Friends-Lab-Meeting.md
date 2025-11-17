@@ -37,7 +37,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 17/11/2025 | Suman | From Evolutionary to Eco-Evolutionary Fitness Landscape Topography of Resource Competition | Pre-reading: [Lee 2023 - Resource competition can explain simplicity in microbial community assembly](https://www.pnas.org/doi/abs/10.1073/pnas.2212113120)
 
-24/11/2025 | Rüya & Emma | MSc project presentation
+24/11/2025 | Rüya & Emma | MSc project presentation | What determines the reachability of high fitness peaks in rugged fitness landscapes?
 
 01/12/2025 | Karolina & Joelle
 
