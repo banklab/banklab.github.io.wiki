@@ -39,13 +39,11 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 24/11/2025 | Rüya & Emma | MSc project presentation | What determines the reachability of high fitness peaks in rugged fitness landscapes? | Pre-reading: [Li 2025 - On the Probability of Reaching High Peaks in Fitness Landscapes by Adaptive Walks](https://pmc.ncbi.nlm.nih.gov/articles/PMC11975533/)
 
-01/12/2025 | Karolina & Joelle
+01/12/2025 | Karolina & Joelle | Signatures of Local Adaptation within Chromosomal Inversions | Pre-reading: [Kirkpatrick 2010 - How and Why Chromosome Inversions Evolve](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000501)
 
-08/12/2025 | [Isabel Alves](https://scholar.google.com/citations?hl=fr&user=In3JrxoAAAAJ&view_op=list_works&sortby=pubdate)
+08/12/2025 | [Isabel Alves](https://scholar.google.com/citations?hl=fr&user=In3JrxoAAAAJ&view_op=list_works&sortby=pubdate) | Gene expression, variable dominance and their impact on molecular diversity | Pre-reading: [Fyon 2015 - Enhancer Runaway and the Evolution of Diploid Gene Expression](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1005665)
 
 15/12/2025 | Ianis & Luis
-
-22/12/2025 |
 
 
 ## Spring 2025
