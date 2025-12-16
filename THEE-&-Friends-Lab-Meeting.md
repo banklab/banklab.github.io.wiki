@@ -10,7 +10,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 ## Spring 2026
 
-> We are also hosting the following invited speakers in the [Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html) this spring: 19/05/2026 [Margaret Owuor,](https://www.wyssacademy.org/en/about-us/team/prof-dr-margaret-owuor); [Lecture Series in Behavioral, Theoretical, and Evolutionary Biology](https://www.iee.unibe.ch/studies/lecture_series_in_behavioral_theoretical_and_evolutionary_biology/index_eng.html): 04/03/2026 [Alan Pachego](https://pachecolab.com/).
+> We are also hosting the following invited speakers in the [Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html) this spring: 19/05/2026 [Margaret Owuor](https://www.wyssacademy.org/en/about-us/team/prof-dr-margaret-owuor); [Lecture Series in Behavioral, Theoretical, and Evolutionary Biology](https://www.iee.unibe.ch/studies/lecture_series_in_behavioral_theoretical_and_evolutionary_biology/index_eng.html): 04/03/2026 [Alan Pachego](https://pachecolab.com/).
 
 12/01/2026 | Claudia | Yearly Lab Review & Preview
 
