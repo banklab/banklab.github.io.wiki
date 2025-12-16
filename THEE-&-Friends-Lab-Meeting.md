@@ -43,7 +43,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 08/12/2025 | [Isabel Alves](https://scholar.google.com/citations?hl=fr&user=In3JrxoAAAAJ&view_op=list_works&sortby=pubdate) | Gene expression, variable dominance and their impact on molecular diversity | Pre-reading: [Fyon 2015 - Enhancer Runaway and the Evolution of Diploid Gene Expression](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1005665)
 
-15/12/2025 | Ianis & Luis
+15/12/2025 | Ianis & Luis | Machine Learning to Identify Environmental Factors Driving Microbial Community Composition | Pre-reading: [Kurokawa 2023 - Metagenomic Thermometer](https://academic.oup.com/dnaresearch/article/30/6/dsad024/7368459?login=false)
 
 
 ## Spring 2025
