@@ -18,7 +18,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 26/01/2026 | Julio
 
-02/02/2026 | [Prachitha Nagendra] (https://orcid.org/0000-0003-4931-2841)
+02/02/2026 | [Prachitha Nagendra](https://orcid.org/0000-0003-4931-2841)
 
 09/02/2026
 
