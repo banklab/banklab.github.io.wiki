@@ -20,7 +20,21 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/02/2026 | [Prachitha Nagendra](https://orcid.org/0000-0003-4931-2841) | Effect of gene flow on adaptation and reproductive isolation in Saccharomyces cerevisiae
 
-09/02/2026 | 
+09/02/2026 | Zach
+
+16/02/2026 | Russ
+
+23/02/2026 | Stefan
+
+02/03/2026 | Loraine
+
+09/03/2026 | Suman
+
+16/03/2026 | Tim
+
+23/03/2026 | Karolina
+
+30/03/2026 | Emma
 
 
 
