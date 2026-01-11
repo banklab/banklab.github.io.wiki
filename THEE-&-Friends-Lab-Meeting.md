@@ -30,17 +30,17 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 09/03/2026 | Suman
 
-16/03/2026 | Sophie Rivara
+16/03/2026 | [Sophie Rivara](https://www.horizons-mag.ch/editorial-team/)
 
 23/03/2026 | Tim
 
 30/03/2026 | Emma
 
-06/04/2026 | Easter
+06/04/2026 | Easter Break
 
 13/04/2026 | Karolina
 
-20/04/2026 | Natalie Ceperley
+20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html)
 
 27/04/2026 | Ianis
 
@@ -54,7 +54,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 01/06/2026 | 
 
-08/06/2026 | Elena Gómez-Sanz
+08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
 15/06/2026 | 
 
