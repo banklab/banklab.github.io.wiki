@@ -14,7 +14,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 12/01/2026 | Claudia | Yearly Lab Review & Preview
 
-19/01/2026 | Dhanya
+19/01/2026 | Dhanya | From Hunters to Hunted: Predator–prey role reversal catalyses fishing-driven regime shifts | Pre-reading: [De Roos 2002 - Size-dependent life-history traits promote catastrophic collapses of top predators](https://www.pnas.org/doi/pdf/10.1073/pnas.192174199)
 
 26/01/2026 | Julio
 
@@ -30,11 +30,37 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 09/03/2026 | Suman
 
-16/03/2026 | Tim
+16/03/2026 | Sophie Rivara
 
-23/03/2026 | Karolina
+23/03/2026 | Tim
 
 30/03/2026 | Emma
+
+06/04/2026 | Easter
+
+13/04/2026 | Karolina
+
+20/04/2026 | Natalie Ceperley
+
+27/04/2026 | Ianis
+
+04/05/2026 | Rüya
+
+11/05/2026 | Stephan
+
+18/05/2026 | Mado
+
+25/05/2026 | Holiday
+
+01/06/2026 | 
+
+08/06/2026 | Elena Gómez-Sanz
+
+15/06/2026 | 
+
+22/06/2026 | 
+
+29/06/2026 | Yannick
 
 
 
