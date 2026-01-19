@@ -16,7 +16,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 19/01/2026 | Dhanya | From Hunters to Hunted: Predator–prey role reversal catalyses fishing-driven regime shifts | Pre-reading: [De Roos 2002 - Size-dependent life-history traits promote catastrophic collapses of top predators](https://www.pnas.org/doi/pdf/10.1073/pnas.192174199)
 
-26/01/2026 | Julio & Janosch | From VCF to Feature Vectors: Building a Machine-Learning-Ready Pipeline for Identifying Local Adaptation in Chromosomal Inversions
+26/01/2026 | Julio & Janosch | Hybrid incompatibilities and heterosis in continuous space & From VCF to Feature Vectors: Building a Machine-Learning-Ready Pipeline for Identifying Local Adaptation in Chromosomal Inversions | Pre-reading: [Barton 1989 - Adaptation, speciation and hybrid zones](https://www.nature.com/articles/341497a0.pdf)
 
 02/02/2026 | [Prachitha Nagendra](https://orcid.org/0000-0003-4931-2841) | Effect of gene flow on adaptation and reproductive isolation in Saccharomyces cerevisiae
 
