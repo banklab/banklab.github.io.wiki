@@ -20,15 +20,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/02/2026 | [Prachitha Nagendra](https://orcid.org/0000-0003-4931-2841) | Effect of gene flow on adaptation and reproductive isolation in Saccharomyces cerevisiae
 
-09/02/2026 | Zach
+09/02/2026 | Poster Flash Talks
 
 16/02/2026 | Russ
 
-23/02/2026 | Stefan
+23/02/2026 | Zach & Itzel
 
 02/03/2026 | Loraine
 
-09/03/2026 | Suman
+09/03/2026 | Stefan
 
 16/03/2026 | [Sophie Rivara](https://www.horizons-mag.ch/editorial-team/)
 
@@ -38,25 +38,25 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 06/04/2026 | Easter Break
 
-13/04/2026 | Karolina
+13/04/2026 | Suman
 
 20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html)
 
-27/04/2026 | Ianis
+27/04/2026 | Karolina
 
-04/05/2026 | Rüya
+04/05/2026 | Ianis
 
-11/05/2026 | Stephan
+11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en)
 
-18/05/2026 | Mado
+18/05/2026 | Rüya
 
 25/05/2026 | Holiday
 
-01/06/2026 | 
+01/06/2026 | Stephan
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
-15/06/2026 | 
+15/06/2026 | Mado
 
 22/06/2026 | 
 
