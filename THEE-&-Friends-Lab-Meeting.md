@@ -22,7 +22,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 09/02/2026 | Poster Flash Talks
 
-16/02/2026 | Russ
+16/02/2026 | Russ | Roe Deer Metagenomics | Pre-reading: [Wolff 2025 - Gene-specific selective sweeps are pervasive across human gut microbiomes](https://www.nature.com/articles/s41586-025-09798-y)
 
 23/02/2026 | Zach & Itzel
 
