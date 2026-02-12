@@ -11,10 +11,10 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 ## Spring 2026
 
 > We are also hosting the following invited speakers in the IEE's seminar series:
-
- [Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html): 31/03/2026 [Charles Mullon](https://lab-mullon.github.io/)
-  
-[Lecture Series in Behavioral, Theoretical, and Evolutionary Biology](https://www.iee.unibe.ch/studies/lecture_series_in_behavioral_theoretical_and_evolutionary_biology/index_eng.html): 04/03/2026 [Alan Pachego](https://pachecolab.com/); 25/03/2026 [Raphaelle Luisier](https://www.luisierlab.com/); 22/04/2026 [Jesse Lasky](https://jesserlasky.github.io/laskylab-web/)
+>
+>[Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html): 31/03/2026 [Charles Mullon](https://lab-mullon.github.io/)
+>  
+>[Lecture Series in Behavioral, Theoretical, and Evolutionary Biology](https://www.iee.unibe.ch/studies/lecture_series_in_behavioral_theoretical_and_evolutionary_biology/index_eng.html): 04/03/2026 [Alan Pachego](https://pachecolab.com/); 25/03/2026 [Raphaelle Luisier](https://www.luisierlab.com/); 22/04/2026 [Jesse Lasky](https://jesserlasky.github.io/laskylab-web/)
 
 12/01/2026 | Claudia | Yearly Lab Review & Preview
 
