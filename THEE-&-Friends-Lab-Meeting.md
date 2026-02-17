@@ -48,21 +48,21 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 27/04/2026 | Karolina
 
-04/05/2026 | Ianis
+04/05/2026 | Rüya
 
 11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en)
 
-18/05/2026 | Rüya
+18/05/2026 | Patrick
 
 25/05/2026 | Holiday
 
-01/06/2026 | Stephan
+01/06/2026 | Ianis
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
-15/06/2026 | Mado
+15/06/2026 | Stephan
 
-22/06/2026 | 
+22/06/2026 | Mado
 
 29/06/2026 | Yannick
 
