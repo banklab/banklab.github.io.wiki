@@ -28,7 +28,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 16/02/2026 | Russ | Roe Deer Metagenomics | Pre-reading: [Wolff 2025 - Gene-specific selective sweeps are pervasive across human gut microbiomes](https://www.nature.com/articles/s41586-025-09798-y)
 
-23/02/2026 | Zach & Itzel
+23/02/2026 | Zach & Itzel | Climate extremes strengthen taxonomic-functional coupling during microbial soil community recovery | Pre-reading: [Knight 2024](https://www.nature.com/articles/s41586-024-08185-3)
 
 02/03/2026 | Loraine
 
