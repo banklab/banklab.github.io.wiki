@@ -160,7 +160,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 16/06/2025 | Sabrina | MSc thesis presentation
 
 # Lab meeting guidelines
-_Version from 18 December 2024_
+_Version from 17 February 2026_
 
 ## Inclusive meetings
 
@@ -169,10 +169,9 @@ All participants of the lab meeting are asked to be mindful of maintaining an in
 ## Presenting
 > These rules do not apply to BSc/MSc thesis or final project presentations, and to talks by invited speakers.
 
-* Your presentation material should not exceed 5 slides (easily readable font size with no more than 30 words per slide (excluding graph labels and legends); no more than 4 figure panels per slide); the first slide should be an introductory slide; no backup slides are allowed; you are allowed/encouraged to draw on the whiteboard or iPad in response to questions that the 5 slides do not address.
-* Phrase what you would like to hear feedback on early during your presentation (e.g., on the research question, presentation flow, ways to attack a specific problem, alternative methods, visualization options, interpretations of a result, conclusions,...).
-* Focus on one problem or question that is important for you at the moment (i.e., no full research talk unless you are practicing for a conference/seminar presentation). Plan to talk for no more than 20-25 minutes in total.
-* Also for preliminary figures, add the meaning and values of all parameters, etc. (no need for it to be pretty), and make sure that figures and text are of readable size on the screen and in the room.
+* Phrase what you would like to hear feedback on early during your presentation (e.g., on the research question, presentation flow, ways to attack a specific problem, alternative methods, visualisation options, interpretations of a result, conclusions,...).
+* Focus on one problem or question that is important for you at the moment (i.e., no full research talk unless you are practising for a conference/seminar presentation). Plan to talk for no more than 20-25 minutes in total.
+* Also, for preliminary figures, add the meaning and values of all parameters, etc. (no need for it to be pretty), and make sure that figures and text are of readable size on the screen and in the room.
 * Make sure to set up the computer/owl/Zoom/microphone/speakers early (with help from the chair) so that we can start on time, especially if you are not using the lab computer. Using the lab computer is recommended for simplicity.
 * Remember that Uni Bern gives you access to licensed images from Adobe Stock and to Biorender.
 
@@ -200,21 +199,9 @@ MSc students and advanced BSc students can receive 2 ECTS credits for this cours
 > Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
 
 * attended regularly during the lecture period (and gave notice in advance of missing a session)
-* chaired one session
-* took minutes in one session
+* chaired one session: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions (if applicable)
+* took "readable" minutes in one session in reasonable English writing; coherently recorded the main questions and suggestions from the audience
 * (co-)presented a paper, mentored by a senior lab member, or presented thesis/project work
-
-## Grading criteria
-
-* fulfilled "passing" criteria above
-* active participation
-> A perfect grade requires: asked questions regularly throughout the semester 
-* "readable" minutes
-> A perfect grade requires: reasonable English writing; coherently recorded the main questions and suggestions from the audience
-* quality of paper presentation 
-> A perfect grade requires: provided small summary; showed and explained key figure(s); raised interesting discussion points; presentation timed to allow for discussion
-* appropriate chairing
-> A perfect grade requires: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions (if applicable)
 
 
 
