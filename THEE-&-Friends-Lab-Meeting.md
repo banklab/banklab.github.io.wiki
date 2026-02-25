@@ -30,7 +30,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 23/02/2026 | Zach & Itzel | Climate extremes strengthen taxonomic-functional coupling during microbial soil community recovery | Pre-reading: [Knight 2024 - Soil microbiomes show consistent and predictable responses to extreme events](https://www.nature.com/articles/s41586-024-08185-3)
 
-02/03/2026 | Loraine
+02/03/2026 | Loraine | Repeatability of adaptation in interacting species | Pre-reading: [Bull 2021 - On coevolution: Asymmetry in the NKCS model](https://www.sciencedirect.com/science/article/pii/S0303264721001222?via%3Dihub)
 
 09/03/2026 | Stefan
 
@@ -42,7 +42,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 06/04/2026 | Easter Break
 
-13/04/2026 | Suman
+13/04/2026 | Patrick Heidbreder
 
 20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html)
 
@@ -56,13 +56,13 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 25/05/2026 | Holiday
 
-01/06/2026 | Ianis
+01/06/2026 | Suman
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
-15/06/2026 | Stephan
+15/06/2026 | Ianis
 
-22/06/2026 | Mado
+22/06/2026 | Stephan/Mado
 
 29/06/2026 | Yannick
 
