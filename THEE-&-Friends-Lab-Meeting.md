@@ -32,7 +32,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/03/2026 | Loraine | Repeatability of adaptation in interacting species | Pre-reading: [Bull 2021 - On coevolution: Asymmetry in the NKCS model](https://www.sciencedirect.com/science/article/pii/S0303264721001222?via%3Dihub)
 
-09/03/2026 | Stefan
+09/03/2026 | Stefan | Reframing the Neolithic Y-chromosome bottleneck in Europeans | Pre-reading: [Karmin 2015 - A recent bottleneck of Y chromosome diversity coincides with a global change in culture](https://pubmed.ncbi.nlm.nih.gov/25770088/)
 
 16/03/2026 | [Sophie Rivara](https://www.horizons-mag.ch/editorial-team/)
 
