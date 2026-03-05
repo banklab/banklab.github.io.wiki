@@ -2,7 +2,7 @@
 ![Image_THEE_LabMeeting_2025](https://github.com/user-attachments/assets/6b22c93e-33d7-485f-85b1-f25aa2cc30ad)
 
 
-Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in D107 (first floor; during the semester)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
+Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in D107 (first floor)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (stephan.peischl@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
