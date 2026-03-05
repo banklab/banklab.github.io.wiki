@@ -36,7 +36,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 16/03/2026 | [Sophie Rivara](https://www.horizons-mag.ch/editorial-team/)
 
-23/03/2026 | Isabela do O
+23/03/2026 | [Isabela do O](https://scholar.google.com/citations?user=m5bSmjAAAAAJ&hl=en)
 
 30/03/2026 | Emma & Tim
 
