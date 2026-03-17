@@ -36,7 +36,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 16/03/2026 | [Sophie Rivara](https://www.horizons-mag.ch/editorial-team/) | Science communication at SNSF
 
-23/03/2026 | [Isabela do O](https://scholar.google.com/citations?user=m5bSmjAAAAAJ&hl=en) | Identifying local adaptation in complex population structures
+23/03/2026 | [Isabela do O](https://scholar.google.com/citations?user=m5bSmjAAAAAJ&hl=en) | Identifying local adaptation in complex population structures | Pre-reading: [do O 2025 - A method for identifying local adaptation in structured populations](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011871)
 
 30/03/2026 | Emma & Tim
 
