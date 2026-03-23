@@ -40,7 +40,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 23/03/2026 | [Isabela do O](https://scholar.google.com/citations?user=m5bSmjAAAAAJ&hl=en) | Identifying local adaptation in complex population structures | Pre-reading: [do O 2025 - A method for identifying local adaptation in structured populations](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011871)
 
-30/03/2026 | Emma & Tim
+30/03/2026 | Emma & Tim | When Captivity is not the End: Modelling the Past and the Future of the Sihek (Todiramphus cinnamominus) & Behind the scenes of a long-term evolution experiment in yeast | Pre-reading: [Barber 2020 - The evolution of coexistence from competition in experimental co-cultures of Escherichia coli and Saccharomyces cerevisiae](https://academic.oup.com/ismej/article/15/3/746/7474502)
 
 06/04/2026 | Easter Break
 
