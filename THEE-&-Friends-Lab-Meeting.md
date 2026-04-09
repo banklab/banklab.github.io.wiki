@@ -44,7 +44,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 06/04/2026 | Easter Break
 
-13/04/2026 | Patrick Heidbreder
+13/04/2026 | Patrick Heidbreder | Genomic incompatibilities are persistent barriers when speciation happens with gene flow in Formica ants | Pre-reading: [Heidbreder 2026](https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag063/8513922)
 
 20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html)
 
