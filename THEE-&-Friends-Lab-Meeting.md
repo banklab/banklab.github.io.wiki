@@ -4,7 +4,7 @@
 
 
 
-Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6 in D107 (first floor)** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
+Lab meetings take place on **Mondays, 15:15, at Mues27 -115** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (stephan.peischl@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
@@ -46,7 +46,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 13/04/2026 | Patrick Heidbreder | Genomic incompatibilities are persistent barriers when speciation happens with gene flow in Formica ants | Pre-reading: [Heidbreder 2026](https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag063/8513922)
 
-20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html)
+20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html) | What will eDNA tell us about where water comes from, where it’s been, and how long it took? | Pre-reading: [URycki 2024 - A new flow path: eDNA connecting hydrology and biology](https://doi.org/10.1002/wat2.1749)
 
 27/04/2026 | Karolina
 
@@ -54,7 +54,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en)
 
-18/05/2026 | Patrick
+18/05/2026 | Patrick & Florian
 
 25/05/2026 | Holiday
 
