@@ -48,7 +48,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 20/04/2026 | [Natalie Ceperley](https://www.geography.unibe.ch/about_us/staff/dr_ceperley_natalie/index_eng.html) | What will eDNA tell us about where water comes from, where it’s been, and how long it took? | Pre-reading: [URycki 2024 - A new flow path: eDNA connecting hydrology and biology](https://doi.org/10.1002/wat2.1749)
 
-27/04/2026 | Karolina
+27/04/2026 | Karolina | The power of FST outlier scans to detect local adaptation in inversions | Pre-reading: [Hoban 2017 - Finding the Genomic Basis of Local Adaptation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5457800/#S16)
 
 04/05/2026 | Rüya
 
