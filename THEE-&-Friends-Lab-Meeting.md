@@ -50,9 +50,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 27/04/2026 | Karolina | The power of FST outlier scans to detect local adaptation in inversions | Pre-reading: [Hoban 2017 - Finding the Genomic Basis of Local Adaptation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5457800/#S16)
 
-04/05/2026 | Rüya
+04/05/2026 | Stephan | Inversions in Space: Holding It Together | Pre-reading: [Kirkpatrick 2005 - Chromosome Inversions, Local Adaptation and Speciation](https://pmc.ncbi.nlm.nih.gov/articles/PMC1461441/pdf/GEN1731419.pdf)
 
-11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en)
+11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en) | Predictability of hybrid evolution | Pre-reading: [Nouhaud 2022 - Rapid and predictable genome evolution across three hybrid ant populations](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001914)
 
 18/05/2026 | Patrick & Florian
 
@@ -64,7 +64,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 15/06/2026 | Ianis
 
-22/06/2026 | Stephan/Mado
+22/06/2026 | Rüya
 
 29/06/2026 | Yannick
 
