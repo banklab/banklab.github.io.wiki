@@ -54,15 +54,15 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 11/05/2026 | [Jonna Kulmuni](https://scholar.google.com/citations?user=KuDNr7EAAAAJ&hl=en) | Predictability of hybrid evolution | Pre-reading: [Nouhaud 2022 - Rapid and predictable genome evolution across three hybrid ant populations](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001914)
 
-18/05/2026 | Patrick & Florian
+18/05/2026 | Patrick & Florian | Targeted sweep-net sampling reveals hidden diversity in Swiss Darwin wasps | Pre-reading: [Papaleo 2022 - The red thread between methylation and mutation in bacterial antibiotic resistance](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.957901/full)
 
 25/05/2026 | Holiday
 
-01/06/2026 | Suman
+01/06/2026 | Moya
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
-15/06/2026 | Ianis
+15/06/2026 | Suman
 
 22/06/2026 | Rüya
 
