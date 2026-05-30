@@ -58,7 +58,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 25/05/2026 | Holiday
 
-01/06/2026 | Moya
+01/06/2026 | Moya Lieffering | Simulating the evolutionary dynamics of compensatory mutations in lattice proteins | Pre-reading: [Chaurasia 2022 - The Structural Determinants of Intra-Protein Compensatory Substitutions](https://pmc.ncbi.nlm.nih.gov/articles/PMC9004419/)
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
 
