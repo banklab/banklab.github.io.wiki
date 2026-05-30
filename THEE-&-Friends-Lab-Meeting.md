@@ -64,9 +64,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 15/06/2026 | Suman
 
-22/06/2026 | Rüya
+22/06/2026 | Rüya & SMBE practice short talks
 
-29/06/2026 | Yannick
+29/06/2026 | Yannick & Janosch
 
 
 
