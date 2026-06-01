@@ -4,7 +4,7 @@
 
 
 
-Lab meetings take place on **Mondays, 15:15, at Mues27 -115** (Mondays 11:15 from September 2026) unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
+Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6, Theory Lab D348** (Mondays 11:15 from September 2026) unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (stephan.peischl@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
