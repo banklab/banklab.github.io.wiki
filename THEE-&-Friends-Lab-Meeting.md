@@ -60,9 +60,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 01/06/2026 | Moya Lieffering | Simulating the evolutionary dynamics of compensatory mutations in lattice proteins | Pre-reading: [Chaurasia 2022 - The Structural Determinants of Intra-Protein Compensatory Substitutions](https://pmc.ncbi.nlm.nih.gov/articles/PMC9004419/)
 
-08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html)
+08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html) | Expanding the Staphylococcal Phage Universe: Diversity, Host Range and Evolutionary Impact | Pre-reading: [Oliveira 2019 - Staphylococci phages display vast genomic diversity and evolutionary relationships](https://link.springer.com/article/10.1186/s12864-019-5647-8)
 
-15/06/2026 | Suman
+15/06/2026 |
 
 22/06/2026 | Rüya & SMBE practice short talks
 
