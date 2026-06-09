@@ -62,7 +62,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 08/06/2026 | [Elena Gómez-Sanz](https://www.vbi.unibe.ch/research/molecular_epidemiology__infectious_diseases/group_gmez_sanz/index_eng.html) | Expanding the Staphylococcal Phage Universe: Diversity, Host Range and Evolutionary Impact | Pre-reading: [Oliveira 2019 - Staphylococci phages display vast genomic diversity and evolutionary relationships](https://link.springer.com/article/10.1186/s12864-019-5647-8)
 
-15/06/2026 |
+15/06/2026 | No labmeeting
 
 22/06/2026 | Rüya & SMBE practice short talks
 
