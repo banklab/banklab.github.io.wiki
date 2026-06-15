@@ -64,7 +64,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 15/06/2026 | No labmeeting
 
-22/06/2026 | Rüya & SMBE practice short talks
+22/06/2026 | Rüya & SMBE practice short talks | Comparing Basin Size Measures and Reachability in Theoretical and Empirical Fitness Landscapes | Pre-reading: [Li 2025 - On the Probability of Reaching High Peaks in Fitness Landscapes by Adaptive Walks](https://academic.oup.com/mbe/article/42/4/msaf066/8090479?login=true)
 
 29/06/2026 | Yannick & Janosch
 
