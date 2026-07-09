@@ -4,11 +4,19 @@
 
 
 
-Lab meetings take place on **Mondays, 15:15, at Baltzerstrasse 6, Theory Lab D348** (Mondays 11:15 from September 2026) unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
+Lab meetings take place on **Mondays, 11:15, at Baltzerstrasse 6, Theory Lab D348** unless otherwise indicated. Everyone is welcome. The schedule is updated regularly with speakers, titles, and pre-reading materials. Invited speakers are indicated by hyperlinks to their Google Scholar profiles or websites. Get in touch with us if you are interested in meeting with one of the invited speakers on the day of their visit, or if you would like to be added to the mailing list (via a Zulip channel).
 
 Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (stephan.peischl@unibe.ch); Claudia Bank (claudia.bank@unibe.ch)
 
 # Schedule
+
+## Fall 2026
+
+> We are also hosting the following invited speakers in the IEE's seminar series:
+>
+>[Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html): TBD [Rowan Barrett](https://scholar.google.ch/citations?user=1Bs4E00AAAAJ&hl=en&oi=ao)
+
+07/09/2026 | [Monica Golumbeanu](https://scholar.google.ch/citations?user=zRQrddgAAAAJ&hl=en&oi=ao) 
 
 ## Spring 2026
 
