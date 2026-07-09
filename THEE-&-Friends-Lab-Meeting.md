@@ -208,6 +208,8 @@ MSc students and advanced BSc students can receive 2 ECTS credits for this cours
 ## Requirements for passing the course
 > Please contact us to discuss the possibility of adjusting course requirements and grading criteria to accommodate your personal limitations (e.g., stage fright, dyslexia, etc.).
 
+Make sure that you are added to the agenda!
+
 * attended regularly during the lecture period (and gave notice in advance of missing a session)
 * chaired one session: arrived in time to set up the computer; announced and monitored break; moderated when necessary; monitored Zoom for virtual questions (if applicable)
 * took "readable" minutes in one session in reasonable English writing; coherently recorded the main questions and suggestions from the audience
