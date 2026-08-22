@@ -20,19 +20,19 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 14/09/2026 | Julio
 
-21/09/2026 | Claire Patiou
+21/09/2026 | [Claire Patiou](https://bornberglab.org/people/patiou/)
 
 28/09/2026 | Amo & Valentino
 
 05/10/2026 | Russ & Ayantik
 
-12/10/2026 | Nikhil Sharma
+12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en)
 
 19/10/2026 | Zach
 
 26/10/2026 | Dhanya
 
-02/11/2026 | Partha Pratim Chakraborty
+02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en)
 
 09/11/2026 | Loraine
 
