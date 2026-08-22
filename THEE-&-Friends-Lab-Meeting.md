@@ -18,6 +18,36 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 07/09/2026 | [Monica Golumbeanu](https://scholar.google.ch/citations?user=zRQrddgAAAAJ&hl=en&oi=ao) 
 
+14/09/2026 | Julio
+
+21/09/2026 | Claire Patiou
+
+28/09/2026 | Amo & Valentino
+
+05/10/2026 | Russ & Ayantik
+
+12/10/2026 | Nikhil Sharma
+
+19/10/2026 | Zach
+
+26/10/2026 | Dhanya
+
+02/11/2026 | Partha Pratim Chakraborty
+
+09/11/2026 | Loraine
+
+16/11/2026 | Stefan
+
+23/11/2026 | Emma
+
+30/11/2026 | Aryahi Kumar
+
+07/12/2026 | Tim
+
+14/12/2026 | Karolina
+
+21/12/2026 | Suman
+
 ## Spring 2026
 
 > We are also hosting the following invited speakers in the IEE's seminar series:
