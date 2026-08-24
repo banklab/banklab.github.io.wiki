@@ -44,9 +44,9 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 07/12/2026 | Tim
 
-14/12/2026 | Karolina
+14/12/2026 | Suman
 
-21/12/2026 | Suman
+21/12/2026 |
 
 ## Spring 2026
 
