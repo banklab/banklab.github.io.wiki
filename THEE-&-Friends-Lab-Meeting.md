@@ -16,7 +16,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 >
 >[Lecture Series in Ecology and Evolution](https://www.iee.unibe.ch/studies/lecture_series_in_ecology_and_evolution/index_eng.html): TBD [Rowan Barrett](https://scholar.google.ch/citations?user=1Bs4E00AAAAJ&hl=en&oi=ao)
 
-07/09/2026 | [Monica Golumbeanu](https://scholar.google.ch/citations?user=zRQrddgAAAAJ&hl=en&oi=ao) 
+07/09/2026 | [Monica Golumbeanu](https://scholar.google.ch/citations?user=zRQrddgAAAAJ&hl=en&oi=ao) | Modelling malaria from the genes to the globe to generate insights for policy | Pre-reading: [Golumbeanu 2023 - Bridging the Gap from Molecular Surveillance to Programmatic Decisions for Malaria Control and Elimination](https://pubmed.ncbi.nlm.nih.gov/38150733/)
 
 14/09/2026 | Julio
 
