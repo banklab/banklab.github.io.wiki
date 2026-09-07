@@ -18,7 +18,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 07/09/2026 | [Monica Golumbeanu](https://scholar.google.ch/citations?user=zRQrddgAAAAJ&hl=en&oi=ao) | Modelling malaria from the genes to the globe to generate insights for policy | Pre-reading: [Golumbeanu 2023 - Bridging the Gap from Molecular Surveillance to Programmatic Decisions for Malaria Control and Elimination](https://pubmed.ncbi.nlm.nih.gov/38150733/)
 
-14/09/2026 | Julio
+14/09/2026 | Julio | Allele-specific expression in freshwater fish of hybrid origin II: Return of the chub | Pre-reading: [Mendes 2025 - Prevalent Hybridisation Between Highly Divergent Iberian Chub Species Produces Contrasting Outcomes Across Different Geographic and Time Scales](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70009)
 
 21/09/2026 | [Claire Patiou](https://bornberglab.org/people/patiou/)
 
