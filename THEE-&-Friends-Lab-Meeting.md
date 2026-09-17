@@ -28,7 +28,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en)
 
-19/10/2026 | Zach
+19/10/2026 | Zach & Maisyaroh
 
 26/10/2026 | Dhanya
 
