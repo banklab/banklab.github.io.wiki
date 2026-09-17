@@ -20,7 +20,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 14/09/2026 | Julio | Allele-specific expression in freshwater fish of hybrid origin II: Return of the chub | Pre-reading: [Mendes 2025 - Prevalent Hybridisation Between Highly Divergent Iberian Chub Species Produces Contrasting Outcomes Across Different Geographic and Time Scales](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70009)
 
-21/09/2026 | [Claire Patiou](https://bornberglab.org/people/patiou/)
+21/09/2026 | [Claire Patiou](https://bornberglab.org/people/patiou/) | Emergence of biological function without positive selection - de novo genes, a case study of constructive neutral evolution | Pre-reading: [Muñoz-Gómez 2021 - Constructive Neutral Evolution 20 Years Later](https://link.springer.com/article/10.1007/s00239-021-09996-y)
 
 28/09/2026 | Amo & Valentino
 
