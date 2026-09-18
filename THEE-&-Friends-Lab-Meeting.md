@@ -34,7 +34,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en)
 
-09/11/2026 | Stefan
+09/11/2026 | Stefan & Joschka
 
 16/11/2026 | Loraine
 
