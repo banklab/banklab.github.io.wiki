@@ -22,7 +22,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 21/09/2026 | [Claire Patiou](https://bornberglab.org/people/patiou/) | Emergence of biological function without positive selection - de novo genes, a case study of constructive neutral evolution | Pre-reading: [Muñoz-Gómez 2021 - Constructive Neutral Evolution 20 Years Later](https://link.springer.com/article/10.1007/s00239-021-09996-y)
 
-28/09/2026 | Amo & Valentino
+28/09/2026 | Amo & Valentino | Genomic Insights into Persistent Antimicrobial Resistance in E. coli from Antimicrobial-Free Swiss Dairy Heifers | Pre-reading: [Hedge 2016 - Practical Approaches for Detecting Selection in Microbial Genomes](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004739)
 
 05/10/2026 | Russ & Ayantik
 
