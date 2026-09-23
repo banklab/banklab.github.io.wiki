@@ -30,19 +30,19 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 19/10/2026 | Zach & Maisyaroh
 
-26/10/2026 | Dhanya
+26/10/2026 | Tim & Nevin
 
 02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en)
 
 09/11/2026 | Stefan & Joschka
 
-16/11/2026 | Loraine
+16/11/2026 | Loraine & Lenny
 
 23/11/2026 | Emma
 
 30/11/2026 | Aryahi Kumar
 
-07/12/2026 | Tim
+07/12/2026 | Dhanya
 
 14/12/2026 | Suman
 
