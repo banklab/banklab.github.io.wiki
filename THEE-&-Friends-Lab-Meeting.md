@@ -42,7 +42,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 30/11/2026 | Aryahi Kumar
 
-07/12/2026 | Dhanya
+07/12/2026 | Dhanya & Tom
 
 14/12/2026 | Suman
 
