@@ -24,7 +24,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 28/09/2026 | Amo & Valentino | Genomic Insights into Persistent Antimicrobial Resistance in E. coli from Antimicrobial-Free Swiss Dairy Heifers | Pre-reading: [Hedge 2016 - Practical Approaches for Detecting Selection in Microbial Genomes](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004739)
 
-05/10/2026 | Russ & Ayantik
+05/10/2026 | Russ & Ayantik | Same Communities, Different Genomes | Pre-reading: [Kim 2024 - Genome-resolved metagenomics: a game changer for microbiome medicine](https://pubmed.ncbi.nlm.nih.gov/38945961/)
 
 12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en)
 
