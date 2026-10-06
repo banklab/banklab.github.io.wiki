@@ -26,7 +26,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 05/10/2026 | Russ & Ayantik | Same Communities, Different Genomes | Pre-reading: [Kim 2024 - Genome-resolved metagenomics: a game changer for microbiome medicine](https://pubmed.ncbi.nlm.nih.gov/38945961/)
 
-12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en)| Evolutionary graph theory: an overview | Pre-reading: [Lieberman 2005 - Evolutionary dynamics on graphs](https://www.nature.com/articles/nature03204)
+12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en) | Evolutionary graph theory: an overview | Pre-reading: [Lieberman 2005 - Evolutionary dynamics on graphs](https://www.nature.com/articles/nature03204)
 
 19/10/2026 | Zach & Maisyaroh
 
