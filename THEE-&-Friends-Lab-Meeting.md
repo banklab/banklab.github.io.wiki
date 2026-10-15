@@ -28,7 +28,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 12/10/2026 | [Nikhil Sharma](https://scholar.google.com/citations?user=H3DoheQAAAAJ&hl=en) | Evolutionary graph theory: an overview | Pre-reading: [Lieberman 2005 - Evolutionary dynamics on graphs](https://www.nature.com/articles/nature03204)
 
-19/10/2026 | Zach & Maisyaroh
+19/10/2026 | Zach & Maisyaroh | How Do Environments Shape Microbiome Composition and Function? | Pre-reading: [Wolfe 2014 - Cheese Rind Communities Provide Tractable Systems for In Situ and In Vitro Studies of Microbial Diversity](https://www.cell.com/cell/fulltext/S0092-8674(14)00745-4?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867414007454%3Fshowall%3Dtrue)
 
 26/10/2026 | Tim & Nevin
 
