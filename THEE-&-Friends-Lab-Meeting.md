@@ -30,7 +30,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 19/10/2026 | Zach & Maisyaroh | How Do Environments Shape Microbiome Composition and Function? | Pre-reading: [Wolfe 2014 - Cheese Rind Communities Provide Tractable Systems for In Situ and In Vitro Studies of Microbial Diversity](https://www.cell.com/cell/fulltext/S0092-8674(14)00745-4?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867414007454%3Fshowall%3Dtrue)
 
-26/10/2026 | Tim & Nevin
+26/10/2026 | Tim & Nevin | De novo human brain enhancers created by single-nucleotide mutations | Pre-reading: [Li 2023 - De novo human brain enhancers created by single-nucleotide mutations](https://www.science.org/doi/10.1126/sciadv.add2911?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed)
 
 02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en)
 
