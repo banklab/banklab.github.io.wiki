@@ -32,7 +32,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 26/10/2026 | Tim & Nevin | De novo human brain enhancers created by single-nucleotide mutations | Pre-reading: [Li 2023 - De novo human brain enhancers created by single-nucleotide mutations](https://www.science.org/doi/10.1126/sciadv.add2911?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed)
 
-02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en)
+02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en) | Long-Term Evolution of Cell Size to Test Nuclear Scaling Laws | Pre-reading: [Garona 2026 - Experimental evolution of cellular miniaturization reveals a putative mechanism for cell size evolution](https://www.pnas.org/doi/10.1073/pnas.2531280123)
 
 09/11/2026 | Stefan & Joschka
 
