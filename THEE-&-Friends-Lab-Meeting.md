@@ -34,7 +34,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 02/11/2026 | [Partha Pratim Chakraborty](https://scholar.google.com/citations?user=nDo15wMAAAAJ&hl=en) | Long-Term Evolution of Cell Size to Test Nuclear Scaling Laws | Pre-reading: [Garona 2026 - Experimental evolution of cellular miniaturization reveals a putative mechanism for cell size evolution](https://www.pnas.org/doi/10.1073/pnas.2531280123)
 
-09/11/2026 | Stefan & Joschka
+09/11/2026 | Stefan & Joschka | Purifying selection and ascertainment sampling could explain the globally inferred male-specific bottleneck | Pre-reading: [Zeng 2018 - Cultural hitchhiking and competition between patrilineal kin groups explain the post-Neolithic Y-chromosome bottleneck](https://www.nature.com/articles/s41467-018-04375-6)
 
 16/11/2026 | Loraine & Lenny
 
