@@ -36,7 +36,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 09/11/2026 | Stefan & Joschka | Purifying selection and ascertainment sampling could explain the globally inferred male-specific bottleneck | Pre-reading: [Zeng 2018 - Cultural hitchhiking and competition between patrilineal kin groups explain the post-Neolithic Y-chromosome bottleneck](https://www.nature.com/articles/s41467-018-04375-6)
 
-16/11/2026 | Loraine & Lenny
+16/11/2026 | Loraine & Lenny | Repeatability of adaptation in a synthetic microbial community | Pre-reading: [Muzafar 2026 - Interspecies interaction alters the trajectory of antibiotic resistance evolution by amplifying negative fitness epistasis](https://academic.oup.com/ismej/article/20/1/wrag014/8459390)
 
 23/11/2026 | Emma
 
