@@ -38,7 +38,7 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 16/11/2026 | Loraine & Lenny | Repeatability of adaptation in a synthetic microbial community | Pre-reading: [Muzafar 2026 - Interspecies interaction alters the trajectory of antibiotic resistance evolution by amplifying negative fitness epistasis](https://academic.oup.com/ismej/article/20/1/wrag014/8459390)
 
-23/11/2026 | Emma
+23/11/2026 | Emma | When Captivity is not the End: Modelling the Past and the Future of the Sihek (Todiramphus cinnamominus) | Pre-reading: [Berenos 2016](https://onlinelibrary.wiley.com/doi/10.1111/mec.13681)
 
 30/11/2026 | Aryahi Kumar
 
