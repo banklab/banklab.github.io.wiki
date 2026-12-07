@@ -40,13 +40,13 @@ Coordinators: Mado Kapopoulou (adamantia.kapopoulou@unibe.ch); Stephan Peischl (
 
 23/11/2026 | Emma | When Captivity is not the End: Modelling the Past and the Future of the Sihek (Todiramphus cinnamominus) | Pre-reading: [Berenos 2016 - Genomic analysis reveals depression due to both individual and maternal inbreeding in a free-living mammal population](https://onlinelibrary.wiley.com/doi/10.1111/mec.13681)
 
-30/11/2026 | Aryahi Kumar
+30/11/2026 | Aryahi Kumar | The curious case of observed epistasis | Pre-reading: [Mackay 2014 - Epistasis and quantitative traits](https://www.nature.com/articles/nrg3627)
 
-07/12/2026 | Dhanya & Tom
+07/12/2026 | Dhanya & Tom | Can you have your fish and eat it too? An ecosystem resilience–service trade-off | Pre-reading: [Soudijn 2021 - Harvesting forage fish can prevent fishing-induced population collapses of large piscivorous fish](https://www.pnas.org/doi/abs/10.1073/pnas.1917079118)
 
-14/12/2026 | Suman
+14/12/2026 | Suman | Fitness peaks in an eco-evolutionary landscape of resource competition | Pre-reading: [Crona 2013 - The peaks and geometry of fitness landscapes](https://pubmed.ncbi.nlm.nih.gov/23036916/)
 
-21/12/2026 |
+21/12/2026 | Mado
 
 ## Spring 2026
 
